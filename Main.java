@@ -10,5 +10,6 @@ class Main{
         //basic programming 
         String name="Navya";
         System.out.printf("My name is:%s",name);
+        
+        }
     }
-}

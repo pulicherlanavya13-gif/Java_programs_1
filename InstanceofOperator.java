@@ -5,6 +5,6 @@ public class InstanceofOperator {
         System.out.println(result instanceof String);
         //num
         int n=10;
-        System.out.println(n instanceof int);
+       
     }
 }
