@@ -31,7 +31,18 @@ public class NestedWhile {
             }
             System.out.println();
             i2++;
-            
+            int i4=1;
+            while(i4<=5){
+                for(int j=1;j<=4;j++){
+                    if(j==2){
+                        continue;
+                    }
+                    System.out.print(i+""+j);
+                    j++;
+                }
+                System.out.println();
+                i4++;
+            }
         }
     }
 }
